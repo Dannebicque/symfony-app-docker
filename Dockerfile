@@ -1,4 +1,4 @@
-FROM debian:bullseye-slim
+FROM debian:trixie-slim
 RUN apt update \
     && apt install -yq --no-install-recommends \
     locales apt-transport-https lsb-release ca-certificates wget unzip curl gnupg2 apache2 nano git sudo whois openssh-client
