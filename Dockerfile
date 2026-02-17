@@ -13,7 +13,7 @@ RUN curl -sSLo /usr/share/keyrings/deb.sury.org-php.gpg https://packages.sury.or
 #NodeJS 20 avec fnm (Fast Node Manager)
 RUN curl -fsSL https://fnm.vercel.app/install | bash \
     && . /root/.bashrc \
-    && fnm use --install-if-missing 20
+    && fnm use --install-if-missing 24
 
 # Set Locales en FR
 RUN echo "en_US.UTF-8 UTF-8" > /etc/locale.gen  \
